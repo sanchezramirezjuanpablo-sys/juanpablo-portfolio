@@ -3,32 +3,31 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AETHER // 01 — Spatial Reference Monitors</title>
-  <meta name="description" content="Concept product launch page for AETHER // 01 studio headphones: finish configurator, interactive noise-cancelling demo and limited pre-order." />
-  <meta name="theme-color" content="#080809" />
+  <title>KRONOS — Institutional Treasury & Liquidity Engine</title>
+  <meta name="description" content="Concept landing page for Kronos, a corporate treasury platform: an interactive yield simulator and a live settlement feed." />
+  <meta name="theme-color" content="#050709" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="AETHER // 01 — Spatial Reference Monitors" />
-  <meta property="og:description" content="Concept product launch page for AETHER // 01 studio headphones: finish configurator, interactive noise-cancelling demo and limited pre-order." />
-  <meta property="og:url" content="https://aether-audio-indol.vercel.app/" />
+  <meta property="og:title" content="KRONOS — Institutional Treasury & Liquidity Engine" />
+  <meta property="og:description" content="Concept landing page for Kronos, a corporate treasury platform: an interactive yield simulator and a live settlement feed." />
+  <meta property="og:url" content="https://kronos-finance-nu.vercel.app/" />
   <meta name="twitter:card" content="summary" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23080809'/%3E%3Crect x='11' y='11' width='10' height='10' fill='%23CCFF00'/%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23050709'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2310B981' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%2310B981'/%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
-            display: ['Space Grotesk', 'sans-serif'],
             mono: ['JetBrains Mono', 'monospace'],
           },
           colors: {
-            void: '#080809',
-            panel: '#101012',
-            acid: '#CCFF00',
+            vault: '#050709',
+            card: '#0B0F13',
+            emeraldPulse: '#10B981',
           }
         }
       }
@@ -36,427 +35,335 @@
   </script>
   <style>
     body {
-      background-color: #080809;
-      color: #F2F2F2;
+      background-color: #050709;
+      color: #F3F4F6;
       overflow-x: hidden;
     }
-
-    /* Architectural Hairline Grid */
-    .arch-border {
-      border-color: rgba(255, 255, 255, 0.09);
+    .glass-panel {
+      background: linear-gradient(180deg, rgba(16, 22, 29, 0.85) 0%, rgba(11, 15, 19, 0.95) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
     }
-
-    /* Hardware Visualizer Metallic Ring */
-    .hardware-chassis {
-      transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .finish-obsidian {
-      background: radial-gradient(circle at 30% 25%, #2a2a2e 0%, #111113 55%, #050506 100%);
-      box-shadow: 0 30px 80px rgba(0,0,0,0.9), inset 0 1px 1px rgba(255,255,255,0.18);
-    }
-
-    .finish-titanium {
-      background: radial-gradient(circle at 30% 25%, #6e7178 0%, #323438 55%, #16171a 100%);
-      box-shadow: 0 30px 80px rgba(0,0,0,0.85), inset 0 1px 2px rgba(255,255,255,0.45);
-    }
-
-    .finish-acid {
-      background: radial-gradient(circle at 30% 25%, #3a4218 0%, #171a0b 55%, #090a05 100%);
-      box-shadow: 0 30px 90px rgba(204, 255, 0, 0.12), inset 0 1px 2px rgba(204, 255, 0, 0.5);
-    }
-
-    /* Custom Range Slider */
     input[type="range"] {
       -webkit-appearance: none;
       appearance: none;
-      background: rgba(255, 255, 255, 0.12);
-      height: 2px;
+      background: rgba(255, 255, 255, 0.1);
+      height: 4px;
+      border-radius: 2px;
       outline: none;
     }
     input[type="range"]::-webkit-slider-thumb {
       -webkit-appearance: none;
       appearance: none;
-      width: 14px;
-      height: 14px;
-      background: #CCFF00;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #10B981;
       cursor: pointer;
-      border-radius: 0px;
-      transition: transform 0.15s ease;
-    }
-    input[type="range"]::-webkit-slider-thumb:hover {
-      transform: scale(1.25);
-    }
-
-    @keyframes slowSpin {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    .spin-slow {
-      animation: slowSpin 28s linear infinite;
+      box-shadow: 0 0 14px rgba(16, 185, 129, 0.55);
     }
   </style>
 </head>
-<body class="antialiased selection:bg-acid selection:text-void">
+<body class="antialiased selection:bg-emeraldPulse selection:text-vault">
 
-  <!-- Top Navigation -->
-  <header class="sticky top-0 z-50 bg-void/85 backdrop-blur-md border-b arch-border">
-    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <span class="w-2.5 h-2.5 bg-acid inline-block"></span>
-        <span class="font-display font-bold tracking-tight text-lg text-white">AETHER<span class="font-mono text-xs text-white/40 font-normal ml-1.5">// 01</span></span>
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-vault/85 backdrop-blur-md border-b border-white/[0.07]">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-5 h-5 rounded-full border-2 border-emeraldPulse flex items-center justify-center">
+          <div class="w-1.5 h-1.5 rounded-full bg-emeraldPulse"></div>
+        </div>
+        <span class="font-semibold tracking-tight text-white">KRONOS<span class="font-mono text-xs text-emeraldPulse ml-1.5">TREASURY</span></span>
       </div>
 
-      <nav class="hidden md:flex items-center gap-10 font-mono text-xs uppercase tracking-widest text-white/50">
-        <a href="#studio" class="hover:text-white transition">Industrial Design</a>
-        <a href="#acoustics" class="hover:text-white transition">Acoustics</a>
-        <a href="#reserve" class="hover:text-white transition">Batch 04</a>
+      <nav class="hidden md:flex items-center gap-8 text-xs font-mono uppercase tracking-wider text-white/50">
+        <a href="#simulator" class="hover:text-white transition">Yield Engine</a>
+        <a href="#access" class="hover:text-white transition">Custody</a>
+        <a href="#settlement" class="hover:text-white transition">Settlement</a>
       </nav>
 
-      <div class="flex items-center gap-4">
-        <span id="cartIndicator" class="hidden sm:inline-block font-mono text-xs text-acid">BATCH 04: OPEN</span>
-        <a href="#reserve" class="bg-acid hover:bg-[#d9ff33] text-void font-mono text-xs font-semibold uppercase tracking-wider px-5 py-2.5 transition">
-          Pre-Order — $549
-        </a>
-      </div>
+      <a href="#access" class="bg-emeraldPulse hover:bg-emerald-400 text-vault font-mono text-xs font-semibold px-4 py-2 rounded transition">
+        Request Desk Access
+      </a>
     </div>
   </header>
 
-  <!-- Editorial Hero -->
-  <section id="studio" class="border-b arch-border">
-    <div class="max-w-7xl mx-auto grid lg:grid-cols-12">
-      <!-- Left Editorial Typography -->
-      <div class="lg:col-span-7 p-6 sm:p-12 lg:p-16 lg:border-r arch-border flex flex-col justify-between">
-        <div>
-          <div class="flex items-center gap-3 font-mono text-xs uppercase tracking-widest text-white/50 mb-6">
-            <span class="text-acid">[01]</span>
-            <span>Beryllium Planar Driver &bull; CNC Aluminum</span>
-          </div>
-
-          <h1 class="font-display text-5xl sm:text-7xl font-bold tracking-tight leading-[0.96] text-white uppercase">
-            Sound <br/>
-            <span class="text-white/35">Sculpted in</span> <br/>
-            Raw Metal.
-          </h1>
-
-          <p class="mt-8 text-white/60 text-base sm:text-lg max-w-xl leading-relaxed font-light">
-            Engineered in Zurich for mastering engineers and obsessive listeners. Zero plastic resonance. Neutral, uncolored reference sound with adaptive spatial DSP.
-          </p>
-        </div>
-
-        <!-- Interactive Finish Switcher -->
-        <div class="mt-12 pt-8 border-t arch-border">
-          <div class="flex flex-wrap items-center justify-between gap-4">
-            <div>
-              <span class="block font-mono text-[11px] uppercase tracking-widest text-white/40">Select Anodized Finish</span>
-              <span id="finishName" class="font-display text-lg font-medium text-white mt-0.5 block">01 // Obsidian Matte</span>
-            </div>
-
-            <div class="flex flex-wrap items-center gap-3" id="finishControls">
-              <button onclick="setFinish('obsidian', '01 // Obsidian Matte', this)" class="finish-btn active px-4 py-2 border border-acid bg-acid/10 font-mono text-xs text-white uppercase transition">
-                Obsidian
-              </button>
-              <button onclick="setFinish('titanium', '02 // Brushed Titanium', this)" class="finish-btn px-4 py-2 border arch-border bg-panel hover:border-white/30 font-mono text-xs text-white/60 uppercase transition">
-                Titanium
-              </button>
-              <button onclick="setFinish('acid', '03 // Acid Edition (Ltd)', this)" class="finish-btn px-4 py-2 border arch-border bg-panel hover:border-white/30 font-mono text-xs text-white/60 uppercase transition">
-                Acid Ltd
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right Interactive Hardware Render & Live Acoustic Ring -->
-      <div class="lg:col-span-5 p-8 sm:p-12 bg-panel flex flex-col items-center justify-between relative min-h-[460px]">
-        <div class="w-full flex items-center justify-between font-mono text-[11px] text-white/40">
-          <span>FREQ: 10Hz – 40kHz</span>
-          <span id="audioModeLabel" class="text-acid">DSP: NEUTRAL</span>
-        </div>
-
-        <!-- Interactive CNC Acoustic Driver Visual -->
-        <div class="relative my-8 flex items-center justify-center">
-          <!-- Outer rotating technical ring -->
-          <div class="w-72 h-72 sm:w-80 sm:h-80 rounded-full border border-dashed border-white/15 spin-slow absolute"></div>
-          
-          <!-- Main Hardware Cup -->
-          <div id="hardwareCup" class="hardware-chassis finish-obsidian w-60 h-60 sm:w-64 sm:h-64 rounded-full border border-white/15 flex items-center justify-center relative">
-            <!-- Acoustic Mesh Pattern -->
-            <div class="w-44 h-44 rounded-full border border-white/10 bg-black/50 backdrop-blur-sm flex items-center justify-center relative overflow-hidden">
-              <canvas id="driverCanvas" class="w-full h-full"></canvas>
-              <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
-                <span class="font-mono text-[10px] tracking-widest text-white/40">AETHER</span>
-                <span class="font-display font-bold text-sm tracking-wider text-white mt-0.5">MK-I</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Interactive Frequency Profile Selector -->
-        <div class="w-full grid grid-cols-3 gap-2 pt-4 border-t arch-border">
-          <button onclick="setDspMode('NEUTRAL', 1.0, this)" class="dsp-btn py-2 font-mono text-[11px] uppercase bg-white text-void font-semibold transition">
-            Flat Studio
-          </button>
-          <button onclick="setDspMode('SUB-BASS', 2.1, this)" class="dsp-btn py-2 font-mono text-[11px] uppercase bg-void border arch-border text-white/60 hover:text-white transition">
-            Sub Boost
-          </button>
-          <button onclick="setDspMode('SPATIAL', 1.6, this)" class="dsp-btn py-2 font-mono text-[11px] uppercase bg-void border arch-border text-white/60 hover:text-white transition">
-            3D Stage
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Technical Metrics Strip -->
-  <section class="border-b arch-border bg-panel/60">
-    <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-white/[0.09]">
-      <div class="p-6 sm:p-8">
-        <div class="font-mono text-xs text-white/40 uppercase">THD + Noise</div>
-        <div class="font-display text-3xl font-bold text-white mt-2">&lt; 0.004%</div>
-        <div class="font-mono text-[11px] text-acid mt-1">Reference Grade</div>
-      </div>
-      <div class="p-6 sm:p-8">
-        <div class="font-mono text-xs text-white/40 uppercase">Battery Endurance</div>
-        <div class="font-display text-3xl font-bold text-white mt-2">68 Hours</div>
-        <div class="font-mono text-[11px] text-white/40 mt-1">aptX Lossless &amp; LDAC</div>
-      </div>
-      <div class="p-6 sm:p-8">
-        <div class="font-mono text-xs text-white/40 uppercase">Chassis Mass</div>
-        <div class="font-display text-3xl font-bold text-white mt-2">284 Grams</div>
-        <div class="font-mono text-[11px] text-white/40 mt-1">Grade-5 Bead-Blasted Alloy</div>
-      </div>
-      <div class="p-6 sm:p-8">
-        <div class="font-mono text-xs text-white/40 uppercase">Latency</div>
-        <div class="font-display text-3xl font-bold text-white mt-2">1.8 ms</div>
-        <div class="font-mono text-[11px] text-acid mt-1">USB-C DAC Direct</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive ANC & Acoustic Calibration Lab -->
-  <section id="acoustics" class="py-20 px-6 border-b arch-border">
-    <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+  <!-- Hero + Interactive Yield Simulator -->
+  <section id="simulator" class="py-20 px-6 relative">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+      <!-- Left Copy -->
       <div class="lg:col-span-5 space-y-6">
-        <span class="font-mono text-xs uppercase tracking-widest text-acid">[02] // Acoustic Lab</span>
-        <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase tracking-tight text-white">
-          Test Active Isolation in Real Time.
-        </h2>
-        <p class="text-white/60 text-sm sm:text-base leading-relaxed">
-          8 beamforming microphones sample ambient noise 48,000 times per second. Adjust the isolation threshold below to inspect attenuation across the audible spectrum.
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emeraldPulse/10 border border-emeraldPulse/25">
+          <span class="w-1.5 h-1.5 rounded-full bg-emeraldPulse animate-pulse"></span>
+          <span class="font-mono text-[11px] text-emeraldPulse uppercase tracking-wider">T-Bill Backed &bull; 5.42% APY Live</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.08] text-white">
+          Programmable corporate treasury with <span class="text-emeraldPulse">instant liquidity.</span>
+        </h1>
+
+        <p class="text-white/60 text-sm sm:text-base leading-relaxed font-light">
+          Automate idle capital allocation across sovereign U.S. Treasury bills and overnight repo markets with T+0 settlement and multi-sig custody.
         </p>
 
-        <div class="p-6 bg-panel border arch-border space-y-4">
-          <div class="flex justify-between font-mono text-xs">
-            <span class="text-white/50 uppercase">ANC Attenuation Level</span>
-            <span id="ancDbLabel" class="text-acid font-semibold">-42 dB (Studio Isolation)</span>
-          </div>
-          <input type="range" id="ancSlider" min="0" max="48" value="42" class="w-full" />
-          <div class="flex justify-between font-mono text-[10px] text-white/35">
-            <span>TRANSPARENT (0dB)</span>
-            <span>COMMUTE (-25dB)</span>
-            <span>MAX ISOLATION (-48dB)</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="lg:col-span-7">
-        <div class="bg-panel border arch-border p-6 sm:p-8">
-          <div class="flex items-center justify-between mb-4 font-mono text-xs">
-            <span class="text-white/50">SPECTRUM ATTENUATION CURVE</span>
-            <span class="text-acid">LIVE SIMULATION</span>
-          </div>
-          <canvas id="ancCurveCanvas" class="w-full h-56 block bg-void border arch-border"></canvas>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Pre-Order / Batch Reservation -->
-  <section id="reserve" class="py-24 px-6">
-    <div class="max-w-5xl mx-auto bg-panel border arch-border p-8 sm:p-14 grid md:grid-cols-12 gap-10 items-center">
-      <div class="md:col-span-7 space-y-4">
-        <span class="font-mono text-xs uppercase tracking-widest text-acid">[03] // Batch 04 Allocation</span>
-        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white uppercase">
-          Reserve your serialized unit.
-        </h2>
-        <p class="text-white/55 text-sm leading-relaxed">
-          Each AETHER // 01 unit is individually laser-serialized and ships with a custom flight case, braided OFC balanced cable, and 3-year studio warranty.
-        </p>
-        <div class="pt-2 flex items-center gap-6 font-mono text-xs text-white/70">
-          <span>&#10003; Ships Worldwide</span>
-          <span>&#10003; 30-Day Studio Trial</span>
-        </div>
-      </div>
-
-      <div class="md:col-span-5 bg-void border arch-border p-6 space-y-5">
-        <div class="flex justify-between items-baseline border-b arch-border pb-4">
+        <div class="grid grid-cols-2 gap-4 pt-4 border-t border-white/[0.08]">
           <div>
-            <div class="font-display font-semibold text-white">AETHER // 01</div>
-            <div id="checkoutFinish" class="font-mono text-xs text-white/45 mt-0.5">Obsidian Matte</div>
+            <div class="font-mono text-2xl font-semibold text-white">$4.82B</div>
+            <div class="text-xs text-white/45 mt-1">Assets Under Custody</div>
           </div>
-          <div class="font-display text-2xl font-bold text-white">$549</div>
+          <div>
+            <div class="font-mono text-2xl font-semibold text-emeraldPulse">0.00s</div>
+            <div class="text-xs text-white/45 mt-1">Redemption Lockup</div>
+          </div>
         </div>
+      </div>
 
-        <button onclick="reserveUnit(this)" class="w-full bg-acid hover:bg-[#d9ff33] text-void font-mono text-xs font-semibold uppercase tracking-widest py-4 transition">
-          Lock Allocation &rarr;
-        </button>
-        <p id="reserveMsg" class="font-mono text-[11px] text-center text-white/40">
-          14 of 200 units remaining in Batch 04
-        </p>
+      <!-- Right Interactive Treasury Simulator -->
+      <div class="lg:col-span-7">
+        <div class="glass-panel rounded-xl p-6 sm:p-8 shadow-2xl">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-5 border-b border-white/[0.08]">
+            <div>
+              <span class="font-mono text-[11px] uppercase tracking-wider text-white/40">Interactive Capital Allocator</span>
+              <h2 class="text-lg font-medium text-white mt-0.5">Simulate Net Treasury Yield</h2>
+            </div>
+            <div class="flex flex-wrap gap-1.5 bg-vault p-1 rounded-lg border border-white/[0.08]" id="tierSelector">
+              <button title="U.S. Treasury bills" onclick="setStrategy('sovereign', 5.42, this)" class="strat-btn px-3 py-1.5 rounded font-mono text-xs bg-emeraldPulse text-vault font-semibold transition">
+                T-Bills (5.42%)
+              </button>
+              <button title="Overnight repo with T-bill collateral" onclick="setStrategy('balanced', 6.85, this)" class="strat-btn px-3 py-1.5 rounded font-mono text-xs text-white/60 hover:text-white transition">
+                Repo+ (6.85%)
+              </button>
+              <button title="Actively managed yield strategy" onclick="setStrategy('alpha', 8.90, this)" class="strat-btn px-3 py-1.5 rounded font-mono text-xs text-white/60 hover:text-white transition">
+                Delta (8.90%)
+              </button>
+            </div>
+          </div>
+
+          <!-- Capital Slider -->
+          <div class="mt-6">
+            <div class="flex justify-between items-baseline mb-2">
+              <span class="font-mono text-xs text-white/50 uppercase">Corporate Idle Cash</span>
+              <span id="capitalDisplay" class="font-mono text-2xl font-semibold text-white">$2,500,000</span>
+            </div>
+            <input type="range" id="capitalSlider" min="100000" max="25000000" step="100000" value="2500000" class="w-full" />
+          </div>
+
+          <!-- Live Growth Chart Canvas -->
+          <div class="mt-6 bg-vault border border-white/[0.07] rounded-lg p-4">
+            <div class="flex justify-between font-mono text-[11px] text-white/40 mb-2">
+              <span>12-MONTH COMPOUND PROJECTION</span>
+              <span class="text-emeraldPulse" id="apyBadge">+5.42% NET APY</span>
+            </div>
+            <canvas id="yieldCanvas" class="w-full h-40 block"></canvas>
+          </div>
+
+          <!-- Output Cards -->
+          <div class="mt-6 grid grid-cols-3 gap-3">
+            <div class="bg-vault/90 border border-white/[0.07] p-3.5 rounded-lg">
+              <div class="font-mono text-[10px] text-white/40 uppercase">Monthly Yield</div>
+              <div id="monthlyYield" class="font-mono text-lg font-semibold text-white mt-1">$11,292</div>
+            </div>
+            <div class="bg-vault/90 border border-white/[0.07] p-3.5 rounded-lg">
+              <div class="font-mono text-[10px] text-white/40 uppercase">Annual Return</div>
+              <div id="annualYield" class="font-mono text-lg font-semibold text-emeraldPulse mt-1">+$135,500</div>
+            </div>
+            <div class="bg-vault/90 border border-white/[0.07] p-3.5 rounded-lg">
+              <div class="font-mono text-[10px] text-white/40 uppercase">vs. 0.40% Checking</div>
+              <div id="bankDelta" class="font-mono text-lg font-semibold text-white mt-1">13.5x more</div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="border-t arch-border py-8 px-6 font-mono text-xs text-white/40">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
-      <div>AETHER ACOUSTICS AG // ZURICH &mdash; TOKYO</div>
-      <div class="flex gap-8">
-        <a href="#studio" class="hover:text-white transition">DESIGN</a>
-        <a href="#acoustics" class="hover:text-white transition">LAB</a>
-        <a href="#reserve" class="hover:text-white transition">PRE-ORDER</a>
+  <!-- Live Ledger Feed -->
+  <section id="settlement" class="py-16 px-6 border-t border-white/[0.07]">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+        <div>
+          <span class="font-mono text-xs text-emeraldPulse uppercase tracking-wider">Real-Time Audit Stream</span>
+          <h2 class="text-2xl font-semibold text-white mt-1">Institutional Settlement Feed</h2>
+        </div>
+        <button onclick="simulateTx()" class="self-start sm:self-auto border border-white/15 hover:border-emeraldPulse text-xs font-mono px-4 py-2 rounded transition text-white/80 hover:text-white">
+          + Simulate Wire Mint
+        </button>
+      </div>
+
+      <div class="glass-panel rounded-xl overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left font-mono text-xs">
+            <thead class="bg-white/[0.03] text-white/40 border-b border-white/[0.07]">
+              <tr>
+                <th class="py-3.5 px-5">TX HASH</th>
+                <th class="py-3.5 px-5">FACILITY</th>
+                <th class="py-3.5 px-5">AMOUNT</th>
+                <th class="py-3.5 px-5">SETTLEMENT</th>
+                <th class="py-3.5 px-5 text-right">STATUS</th>
+              </tr>
+            </thead>
+            <tbody id="ledgerBody" class="divide-y divide-white/[0.06] text-white/80">
+              <tr>
+                <td class="py-3.5 px-5 text-white/50">0x94f2...81c4</td>
+                <td class="py-3.5 px-5">US-TBILL-3M</td>
+                <td class="py-3.5 px-5 text-white font-semibold">$1,450,000.00</td>
+                <td class="py-3.5 px-5 text-white/50">Fedwire T+0</td>
+                <td class="py-3.5 px-5 text-right text-emeraldPulse">SETTLED</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 text-white/50">0x31a8...40e9</td>
+                <td class="py-3.5 px-5">OVERNIGHT-REPO</td>
+                <td class="py-3.5 px-5 text-white font-semibold">$820,000.00</td>
+                <td class="py-3.5 px-5 text-white/50">Instant USDC</td>
+                <td class="py-3.5 px-5 text-right text-emeraldPulse">SETTLED</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 text-white/50">0x77c1...19b2</td>
+                <td class="py-3.5 px-5">US-TBILL-6M</td>
+                <td class="py-3.5 px-5 text-white font-semibold">$3,100,000.00</td>
+                <td class="py-3.5 px-5 text-white/50">SWIFT Direct</td>
+                <td class="py-3.5 px-5 text-right text-emeraldPulse">SETTLED</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
-    <div class="max-w-7xl mx-auto mt-6 text-center sm:text-left text-[11px] text-white/35">Concept site · Designed &amp; built by <a href="https://juan-pablo-sanchez-ramirez.vercel.app/" target="_blank" rel="noopener" class="underline underline-offset-4 hover:text-white transition">Juan Pablo Sánchez Ramírez</a></div>
+  </section>
+
+  <!-- Security & CTA -->
+  <section id="access" class="py-20 px-6 border-t border-white/[0.07]">
+    <div class="max-w-4xl mx-auto text-center space-y-6">
+      <h2 class="text-3xl sm:text-4xl font-semibold text-white">Onboard your corporate entity in 24 hours.</h2>
+      <p class="text-white/55 text-sm sm:text-base max-w-xl mx-auto">
+        Bankruptcy-remote segregated accounts with SOC2 Type II compliance and programmatic API treasury controls.
+      </p>
+      <div class="pt-2">
+        <a href="#simulator" class="inline-block bg-emeraldPulse hover:bg-emerald-400 text-vault font-mono text-xs font-semibold uppercase tracking-wider px-8 py-4 rounded transition">
+          Open Institutional Account &rarr;
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="border-t border-white/[0.07] py-8 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-white/40">
+      <div>KRONOS TREASURY // INSTITUTIONAL LIQUIDITY</div>
+      <div class="flex gap-6">
+        <a href="#simulator" class="hover:text-white transition">YIELD ENGINE</a>
+        <a href="#settlement" class="hover:text-white transition">SETTLEMENT</a>
+        <a href="#access" class="hover:text-white transition">ACCESS</a>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto mt-6 text-center sm:text-left font-mono text-[11px] text-white/35">Concept site · Designed &amp; built by <a href="https://juan-pablo-sanchez-ramirez.vercel.app/" target="_blank" rel="noopener" class="underline underline-offset-4 hover:text-white transition">Juan Pablo Sánchez Ramírez</a></div>
   </footer>
 
   <script>
-    // 1. Finish Switcher
-    function setFinish(style, label, btn) {
-      const cup = document.getElementById('hardwareCup');
-      cup.classList.remove('finish-obsidian', 'finish-titanium', 'finish-acid');
-      cup.classList.add(`finish-${style}`);
+    let currentApy = 5.42;
+    let currentCapital = 2500000;
 
-      document.getElementById('finishName').textContent = label;
-      document.getElementById('checkoutFinish').textContent = label.split('// ')[1];
+    const capitalSlider = document.getElementById('capitalSlider');
+    const capitalDisplay = document.getElementById('capitalDisplay');
+    const monthlyYield = document.getElementById('monthlyYield');
+    const annualYield = document.getElementById('annualYield');
+    const bankDelta = document.getElementById('bankDelta');
+    const apyBadge = document.getElementById('apyBadge');
+    const yieldCanvas = document.getElementById('yieldCanvas');
+    const yCtx = yieldCanvas.getContext('2d');
 
-      document.querySelectorAll('.finish-btn').forEach(b => {
-        b.classList.remove('border-acid', 'bg-acid/10', 'text-white');
-        b.classList.add('arch-border', 'bg-panel', 'text-white/60');
+    function setStrategy(name, apy, btn) {
+      currentApy = apy;
+      apyBadge.textContent = `+${apy.toFixed(2)}% NET APY`;
+      document.querySelectorAll('.strat-btn').forEach(b => {
+        b.className = 'strat-btn px-3 py-1.5 rounded font-mono text-xs text-white/60 hover:text-white transition';
       });
-      btn.classList.remove('arch-border', 'bg-panel', 'text-white/60');
-      btn.classList.add('border-acid', 'bg-acid/10', 'text-white');
+      btn.className = 'strat-btn px-3 py-1.5 rounded font-mono text-xs bg-emeraldPulse text-vault font-semibold transition';
+      updateSimulator();
     }
 
-    // 2. DSP Mode & Driver Canvas Visualizer
-    let dspIntensity = 1.0;
-    function setDspMode(mode, intensity, btn) {
-      dspIntensity = intensity;
-      document.getElementById('audioModeLabel').textContent = `DSP: ${mode}`;
+    function updateSimulator() {
+      const annual = currentCapital * (currentApy / 100);
+      const monthly = annual / 12;
+      const delta = (currentApy / 0.40).toFixed(1);
 
-      document.querySelectorAll('.dsp-btn').forEach(b => {
-        b.className = 'dsp-btn py-2 font-mono text-[11px] uppercase bg-void border arch-border text-white/60 hover:text-white transition';
-      });
-      btn.className = 'dsp-btn py-2 font-mono text-[11px] uppercase bg-white text-void font-semibold transition';
+      capitalDisplay.textContent = `$${currentCapital.toLocaleString()}`;
+      monthlyYield.textContent = `$${Math.round(monthly).toLocaleString()}`;
+      annualYield.textContent = `+$${Math.round(annual).toLocaleString()}`;
+      bankDelta.textContent = `${delta}x more`;
+      drawYieldChart();
     }
 
-    const driverCanvas = document.getElementById('driverCanvas');
-    const dCtx = driverCanvas.getContext('2d');
-    let dTick = 0;
+    function drawYieldChart() {
+      yieldCanvas.width = yieldCanvas.offsetWidth * 2;
+      yieldCanvas.height = yieldCanvas.offsetHeight * 2;
+      const w = yieldCanvas.width;
+      const h = yieldCanvas.height;
+      yCtx.clearRect(0, 0, w, h);
 
-    function animateDriver() {
-      driverCanvas.width = driverCanvas.offsetWidth * 2;
-      driverCanvas.height = driverCanvas.offsetHeight * 2;
-      const w = driverCanvas.width;
-      const h = driverCanvas.height;
-      const cx = w / 2;
-      const cy = h / 2;
+      // Baseline bank curve (flat)
+      yCtx.beginPath();
+      yCtx.strokeStyle = 'rgba(255,255,255,0.2)';
+      yCtx.setLineDash([6, 6]);
+      yCtx.lineWidth = 2;
+      yCtx.moveTo(0, h * 0.82);
+      yCtx.lineTo(w, h * 0.78);
+      yCtx.stroke();
+      yCtx.setLineDash([]);
 
-      dCtx.clearRect(0, 0, w, h);
+      // Kronos compound curve
+      const lift = (currentApy / 9.5) * (h * 0.62);
+      const grad = yCtx.createLinearGradient(0, 0, 0, h);
+      grad.addColorStop(0, 'rgba(16, 185, 129, 0.28)');
+      grad.addColorStop(1, 'rgba(16, 185, 129, 0.0)');
 
-      for (let i = 1; i <= 4; i++) {
-        const pulse = Math.sin(dTick * 0.05 * dspIntensity - i * 0.8) * (6 * dspIntensity);
-        const radius = (i * 26) + pulse;
-        dCtx.beginPath();
-        dCtx.arc(cx, cy, Math.max(10, radius), 0, Math.PI * 2);
-        dCtx.strokeStyle = i === 2 ? 'rgba(204, 255, 0, 0.45)' : 'rgba(255, 255, 255, 0.12)';
-        dCtx.lineWidth = 2;
-        dCtx.stroke();
+      yCtx.beginPath();
+      yCtx.moveTo(0, h * 0.82);
+      for (let x = 0; x <= w; x += 10) {
+        const progress = x / w;
+        const y = (h * 0.82) - (Math.pow(progress, 1.35) * lift);
+        yCtx.lineTo(x, y);
       }
+      yCtx.lineTo(w, h);
+      yCtx.lineTo(0, h);
+      yCtx.closePath();
+      yCtx.fillStyle = grad;
+      yCtx.fill();
 
-      dTick++;
-      requestAnimationFrame(animateDriver);
-    }
-    animateDriver();
-
-    // 3. ANC Acoustic Curve Canvas
-    const ancSlider = document.getElementById('ancSlider');
-    const ancDbLabel = document.getElementById('ancDbLabel');
-    const ancCanvas = document.getElementById('ancCurveCanvas');
-    const aCtx = ancCanvas.getContext('2d');
-
-    function drawAncCurve() {
-      const db = parseInt(ancSlider.value);
-      let tag = 'Transparent Mode';
-      if (db >= 38) tag = 'Studio Isolation';
-      else if (db >= 20) tag = 'Urban Commute';
-      else if (db > 5) tag = 'Light Attenuation';
-
-      ancDbLabel.textContent = `-${db} dB (${tag})`;
-
-      ancCanvas.width = ancCanvas.offsetWidth * 2;
-      ancCanvas.height = ancCanvas.offsetHeight * 2;
-      const w = ancCanvas.width;
-      const h = ancCanvas.height;
-
-      aCtx.clearRect(0, 0, w, h);
-
-      // Subtle reference grid
-      aCtx.strokeStyle = 'rgba(255,255,255,0.06)';
-      aCtx.lineWidth = 1;
-      for (let y = h * 0.25; y < h; y += h * 0.25) {
-        aCtx.beginPath();
-        aCtx.moveTo(0, y);
-        aCtx.lineTo(w, y);
-        aCtx.stroke();
+      yCtx.beginPath();
+      yCtx.strokeStyle = '#10B981';
+      yCtx.lineWidth = 3;
+      for (let x = 0; x <= w; x += 10) {
+        const progress = x / w;
+        const y = (h * 0.82) - (Math.pow(progress, 1.35) * lift);
+        if (x === 0) yCtx.moveTo(x, y);
+        else yCtx.lineTo(x, y);
       }
-
-      // Ambient Noise Baseline (Grey)
-      aCtx.beginPath();
-      aCtx.strokeStyle = 'rgba(255,255,255,0.28)';
-      aCtx.lineWidth = 2;
-      for (let x = 0; x <= w; x += 6) {
-        const y = h * 0.28 + Math.sin(x * 0.015) * 16;
-        if (x === 0) aCtx.moveTo(x, y);
-        else aCtx.lineTo(x, y);
-      }
-      aCtx.stroke();
-
-      // Attenuated Signal Curve (Acid Lime)
-      aCtx.beginPath();
-      aCtx.strokeStyle = '#CCFF00';
-      aCtx.lineWidth = 3;
-      const drop = (db / 48) * (h * 0.52);
-
-      for (let x = 0; x <= w; x += 6) {
-        const freqFactor = Math.sin((x / w) * Math.PI);
-        const y = (h * 0.28) + (drop * freqFactor) + Math.cos(x * 0.02) * 10;
-        if (x === 0) aCtx.moveTo(x, y);
-        else aCtx.lineTo(x, y);
-      }
-      aCtx.stroke();
+      yCtx.stroke();
     }
 
-    ancSlider.addEventListener('input', drawAncCurve);
-    window.addEventListener('resize', drawAncCurve);
-    drawAncCurve();
+    capitalSlider.addEventListener('input', e => {
+      currentCapital = parseInt(e.target.value);
+      updateSimulator();
+    });
+    window.addEventListener('resize', drawYieldChart);
+    updateSimulator();
 
-    // 4. Batch Reservation Interaction
-    let remaining = 14;
-    function reserveUnit(btn) {
-      if (remaining > 1) {
-        remaining--;
-        btn.textContent = '✓ Unit Reserved in Batch 04';
-        btn.classList.remove('bg-acid', 'text-void');
-        btn.classList.add('bg-white', 'text-void');
-        document.getElementById('reserveMsg').textContent = `${remaining} of 200 units remaining in Batch 04`;
-        setTimeout(() => {
-          btn.textContent = 'Lock Allocation →';
-          btn.classList.remove('bg-white');
-          btn.classList.add('bg-acid');
-        }, 2200);
-      }
+    // Simulate Live Ledger Row
+    function simulateTx() {
+      const tbody = document.getElementById('ledgerBody');
+      const hash = '0x' + Math.random().toString(16).substring(2, 6) + '...' + Math.random().toString(16).substring(2, 6);
+      const amount = (Math.floor(Math.random() * 45 + 5) * 100000).toLocaleString();
+      const row = document.createElement('tr');
+      row.className = 'bg-emeraldPulse/10 transition-colors duration-1000';
+      row.innerHTML = `
+        <td class="py-3.5 px-5 text-white/50">${hash}</td>
+        <td class="py-3.5 px-5">US-TBILL-1M</td>
+        <td class="py-3.5 px-5 text-white font-semibold">$${amount}.00</td>
+        <td class="py-3.5 px-5 text-white/50">Instant Mint</td>
+        <td class="py-3.5 px-5 text-right text-emeraldPulse">SETTLED</td>
+      `;
+      tbody.insertBefore(row, tbody.firstChild);
+      if (tbody.children.length > 5) tbody.removeChild(tbody.lastChild);
+      setTimeout(() => row.classList.remove('bg-emeraldPulse/10'), 800);
     }
   </script>
 </body>
