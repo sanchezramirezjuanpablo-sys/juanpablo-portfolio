@@ -1,35 +1,34 @@
 <!DOCTYPE html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VECTRA — Deterministic AI Inference Infrastructure</title>
-  <meta name="description" content="Concept landing page for Vectra, an edge AI inference platform: live telemetry sandbox, region ping tests, benchmarks and a cost calculator." />
-  <meta name="theme-color" content="#060608" />
+  <title>AETHER // 01 — Spatial Reference Monitors</title>
+  <meta name="description" content="Concept product launch page for AETHER // 01 studio headphones: finish configurator, interactive noise-cancelling demo and limited pre-order." />
+  <meta name="theme-color" content="#080809" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="VECTRA — Deterministic AI Inference Infrastructure" />
-  <meta property="og:description" content="Concept landing page for Vectra, an edge AI inference platform: live telemetry sandbox, region ping tests, benchmarks and a cost calculator." />
-  <meta property="og:url" content="https://vectra-ai-virid.vercel.app/" />
+  <meta property="og:title" content="AETHER // 01 — Spatial Reference Monitors" />
+  <meta property="og:description" content="Concept product launch page for AETHER // 01 studio headphones: finish configurator, interactive noise-cancelling demo and limited pre-order." />
+  <meta property="og:url" content="https://aether-audio-indol.vercel.app/" />
   <meta name="twitter:card" content="summary" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FF5500'/%3E%3Crect x='11' y='11' width='10' height='10' fill='%23060608' transform='rotate(45 16 16)'/%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23080809'/%3E%3Crect x='11' y='11' width='10' height='10' fill='%23CCFF00'/%3E%3C/svg%3E" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
-      darkMode: 'class',
       theme: {
         extend: {
           fontFamily: {
             sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
             mono: ['JetBrains Mono', 'monospace'],
           },
           colors: {
-            obsidian: '#060608',
-            surface: '#0C0C0F',
-            borderSubtle: 'rgba(255, 255, 255, 0.08)',
-            accent: '#FF5500',
+            void: '#080809',
+            panel: '#101012',
+            acid: '#CCFF00',
           }
         }
       }
@@ -37,546 +36,427 @@
   </script>
   <style>
     body {
-      background-color: #060608;
-      color: #F4F4F6;
+      background-color: #080809;
+      color: #F2F2F2;
       overflow-x: hidden;
     }
 
-    /* Subtle architectural grid background */
-    .bg-grid {
-      background-size: 48px 48px;
-      background-image: 
-        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    /* Architectural Hairline Grid */
+    .arch-border {
+      border-color: rgba(255, 255, 255, 0.09);
     }
 
-    /* Spotlight Card Effect */
-    .spotlight-card {
-      position: relative;
-      background: #0C0C0F;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      overflow: hidden;
-      transition: border-color 0.3s ease;
+    /* Hardware Visualizer Metallic Ring */
+    .hardware-chassis {
+      transition: all 0.5s cubic-bezier(0.22, 1, 0.36, 1);
     }
-    .spotlight-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(
-        600px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
-        rgba(255, 85, 0, 0.09),
-        transparent 40%
-      );
-      opacity: 0;
-      transition: opacity 0.3s ease;
-      pointer-events: none;
+
+    .finish-obsidian {
+      background: radial-gradient(circle at 30% 25%, #2a2a2e 0%, #111113 55%, #050506 100%);
+      box-shadow: 0 30px 80px rgba(0,0,0,0.9), inset 0 1px 1px rgba(255,255,255,0.18);
     }
-    .spotlight-card:hover::before {
-      opacity: 1;
+
+    .finish-titanium {
+      background: radial-gradient(circle at 30% 25%, #6e7178 0%, #323438 55%, #16171a 100%);
+      box-shadow: 0 30px 80px rgba(0,0,0,0.85), inset 0 1px 2px rgba(255,255,255,0.45);
     }
-    .spotlight-card:hover {
-      border-color: rgba(255, 255, 255, 0.18);
+
+    .finish-acid {
+      background: radial-gradient(circle at 30% 25%, #3a4218 0%, #171a0b 55%, #090a05 100%);
+      box-shadow: 0 30px 90px rgba(204, 255, 0, 0.12), inset 0 1px 2px rgba(204, 255, 0, 0.5);
     }
 
     /* Custom Range Slider */
     input[type="range"] {
       -webkit-appearance: none;
       appearance: none;
-      background: rgba(255, 255, 255, 0.1);
-      height: 4px;
-      border-radius: 2px;
+      background: rgba(255, 255, 255, 0.12);
+      height: 2px;
       outline: none;
     }
     input[type="range"]::-webkit-slider-thumb {
       -webkit-appearance: none;
       appearance: none;
-      width: 16px;
-      height: 16px;
-      border-radius: 50%;
-      background: #FF5500;
+      width: 14px;
+      height: 14px;
+      background: #CCFF00;
       cursor: pointer;
-      box-shadow: 0 0 12px rgba(255, 85, 0, 0.6);
+      border-radius: 0px;
       transition: transform 0.15s ease;
     }
     input[type="range"]::-webkit-slider-thumb:hover {
-      transform: scale(1.2);
+      transform: scale(1.25);
     }
 
-    @keyframes pulse-dot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.85); }
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
     }
-    .live-dot {
-      animation: pulse-dot 2s infinite ease-in-out;
+    .spin-slow {
+      animation: slowSpin 28s linear infinite;
     }
   </style>
 </head>
-<body class="bg-grid antialiased selection:bg-accent selection:text-white">
+<body class="antialiased selection:bg-acid selection:text-void">
 
-  <!-- Navbar -->
-  <header class="fixed top-0 inset-x-0 z-50 border-b border-white/[0.06] bg-[#060608]/80 backdrop-blur-md">
-    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 bg-void/85 backdrop-blur-md border-b arch-border">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
       <div class="flex items-center gap-3">
-        <div class="w-6 h-6 bg-accent flex items-center justify-center rounded-sm">
-          <div class="w-2.5 h-2.5 bg-obsidian rotate-45"></div>
-        </div>
-        <span class="font-mono font-semibold tracking-wider text-sm text-white">VECTRA<span class="text-white/40">.SYS</span></span>
+        <span class="w-2.5 h-2.5 bg-acid inline-block"></span>
+        <span class="font-display font-bold tracking-tight text-lg text-white">AETHER<span class="font-mono text-xs text-white/40 font-normal ml-1.5">// 01</span></span>
       </div>
 
-      <nav class="hidden md:flex items-center gap-8 text-xs font-mono uppercase tracking-widest text-white/60">
-        <a href="#architecture" class="hover:text-white transition">Architecture</a>
-        <a href="#benchmarks" class="hover:text-white transition">Benchmarks</a>
-        <a href="#roi" class="hover:text-white transition">Estimator</a>
+      <nav class="hidden md:flex items-center gap-10 font-mono text-xs uppercase tracking-widest text-white/50">
+        <a href="#studio" class="hover:text-white transition">Industrial Design</a>
+        <a href="#acoustics" class="hover:text-white transition">Acoustics</a>
+        <a href="#reserve" class="hover:text-white transition">Batch 04</a>
       </nav>
 
-      <div class="flex items-center gap-3">
-        <a href="#roi" class="hidden sm:inline-block text-xs font-mono text-white/70 hover:text-white px-3 py-2 transition">Pricing</a>
-        <a href="#cta" class="text-xs font-mono font-medium bg-white text-obsidian px-4 py-2 rounded-sm hover:bg-white/90 transition">
-          Deploy Node &rarr;
+      <div class="flex items-center gap-4">
+        <span id="cartIndicator" class="hidden sm:inline-block font-mono text-xs text-acid">BATCH 04: OPEN</span>
+        <a href="#reserve" class="bg-acid hover:bg-[#d9ff33] text-void font-mono text-xs font-semibold uppercase tracking-wider px-5 py-2.5 transition">
+          Pre-Order — $549
         </a>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="pt-32 pb-20 px-6 relative">
-    <div class="max-w-6xl mx-auto">
-      <!-- Status Pill -->
-      <div class="inline-flex items-center gap-2.5 px-3 py-1 rounded-full border border-white/10 bg-white/[0.03] mb-8">
-        <span class="w-2 h-2 rounded-full bg-accent live-dot"></span>
-        <span class="font-mono text-[11px] uppercase tracking-widest text-white/70">Engine v4.2 Live — Sub-12ms Global Inference</span>
-      </div>
-
-      <div class="grid lg:grid-cols-12 gap-12 items-center">
-        <!-- Left Copy -->
-        <div class="lg:col-span-6 space-y-6">
-          <h1 class="text-4xl sm:text-6xl font-semibold tracking-tight leading-[1.06] text-white">
-            Zero-latency AI infrastructure for <span class="text-white/40">critical systems.</span>
-          </h1>
-          <p class="text-base sm:text-lg text-white/60 leading-relaxed max-w-xl font-light">
-            Eliminate cold starts and unpredictable token queues. Vectra routes neural workloads across bare-metal edge clusters with deterministic speed.
-          </p>
-
-          <div class="pt-2 flex flex-wrap items-center gap-4">
-            <a href="#cta" class="bg-accent hover:bg-[#ff661a] text-white font-mono text-xs uppercase tracking-wider px-6 py-3.5 rounded-sm transition shadow-[0_0_25px_rgba(255,85,0,0.3)]">
-              Start Free Cluster
-            </a>
-            <a href="#architecture" class="border border-white/15 hover:border-white/40 text-white font-mono text-xs uppercase tracking-wider px-6 py-3.5 rounded-sm transition">
-              Explore Stack
-            </a>
-          </div>
-
-          <div class="pt-6 border-t border-white/[0.08] grid grid-cols-3 gap-4">
-            <div>
-              <div class="font-mono text-xl font-semibold text-white">99.998%</div>
-              <div class="text-xs text-white/40 mt-0.5">Uptime SLA</div>
-            </div>
-            <div>
-              <div class="font-mono text-xl font-semibold text-white">8.4 ms</div>
-              <div class="text-xs text-white/40 mt-0.5">P99 Latency</div>
-            </div>
-            <div>
-              <div class="font-mono text-xl font-semibold text-white">42 Regions</div>
-              <div class="text-xs text-white/40 mt-0.5">Bare-Metal Edge</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Interactive Console -->
-        <div class="lg:col-span-6">
-          <div class="spotlight-card rounded-md p-6 shadow-2xl">
-            <div class="flex items-center justify-between pb-4 border-b border-white/[0.08]">
-              <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-full bg-white/20"></span>
-                <span class="w-2.5 h-2.5 rounded-full bg-white/20"></span>
-                <span class="w-2.5 h-2.5 rounded-full bg-accent"></span>
-                <span class="font-mono text-xs text-white/50 ml-2">LIVE_TELEMETRY_SANDBOX</span>
-              </div>
-              <span id="statusBadge" class="font-mono text-[11px] text-emerald-400 bg-emerald-400/10 px-2 py-0.5 rounded">OPTIMAL</span>
-            </div>
-
-            <!-- Interactive Model Selector -->
-            <div class="mt-5">
-              <label class="block font-mono text-[11px] uppercase tracking-wider text-white/40 mb-2">Select Inference Model</label>
-              <div class="grid grid-cols-3 gap-2" id="modelSelector">
-                <button data-model="nano" data-latency="6.2" data-tps="4200" class="model-btn active font-mono text-xs py-2.5 px-3 rounded-sm border border-accent bg-accent/10 text-white transition">
-                  Vectra-Nano
-                </button>
-                <button data-model="core" data-latency="11.8" data-tps="2150" class="model-btn font-mono text-xs py-2.5 px-3 rounded-sm border border-white/10 bg-white/[0.02] text-white/60 hover:text-white transition">
-                  Vectra-Core
-                </button>
-                <button data-model="ultra" data-latency="19.4" data-tps="980" class="model-btn font-mono text-xs py-2.5 px-3 rounded-sm border border-white/10 bg-white/[0.02] text-white/60 hover:text-white transition">
-                  Vectra-Ultra
-                </button>
-              </div>
-            </div>
-
-            <!-- Interactive Concurrency Slider -->
-            <div class="mt-5">
-              <div class="flex justify-between font-mono text-xs mb-2">
-                <span class="text-white/40 uppercase text-[11px]">Concurrent Requests</span>
-                <span id="concurrencyVal" class="text-white font-semibold">1,250 req/s</span>
-              </div>
-              <input type="range" id="concurrencySlider" min="100" max="5000" step="50" value="1250" class="w-full" />
-            </div>
-
-            <!-- Live Canvas Waveform -->
-            <div class="mt-5 bg-[#060608] border border-white/[0.06] rounded p-3">
-              <canvas id="telemetryCanvas" class="w-full h-32 block"></canvas>
-            </div>
-
-            <!-- Dynamic Output Metrics -->
-            <div class="mt-4 grid grid-cols-3 gap-3 pt-2">
-              <div class="bg-white/[0.02] border border-white/[0.06] p-3 rounded-sm">
-                <div class="font-mono text-[10px] text-white/40 uppercase">Est. Latency</div>
-                <div id="liveLatency" class="font-mono text-lg font-semibold text-accent mt-0.5">6.8 ms</div>
-              </div>
-              <div class="bg-white/[0.02] border border-white/[0.06] p-3 rounded-sm">
-                <div class="font-mono text-[10px] text-white/40 uppercase">Throughput</div>
-                <div id="liveTps" class="font-mono text-lg font-semibold text-white mt-0.5">4,200 tok/s</div>
-              </div>
-              <div class="bg-white/[0.02] border border-white/[0.06] p-3 rounded-sm">
-                <div class="font-mono text-[10px] text-white/40 uppercase">Packet Loss</div>
-                <div class="font-mono text-lg font-semibold text-emerald-400 mt-0.5">0.00%</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Bento Grid Architecture -->
-  <section id="architecture" class="py-20 px-6 border-t border-white/[0.06]">
-    <div class="max-w-6xl mx-auto">
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+  <!-- Editorial Hero -->
+  <section id="studio" class="border-b arch-border">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-12">
+      <!-- Left Editorial Typography -->
+      <div class="lg:col-span-7 p-6 sm:p-12 lg:p-16 lg:border-r arch-border flex flex-col justify-between">
         <div>
-          <span class="font-mono text-xs uppercase tracking-widest text-accent">01 // System Architecture</span>
-          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-white mt-2">Engineered for deterministic scale.</h2>
-        </div>
-        <p class="text-sm text-white/50 max-w-md">Every layer is stripped of virtualization overhead, giving your models direct hardware execution.</p>
-      </div>
+          <div class="flex items-center gap-3 font-mono text-xs uppercase tracking-widest text-white/50 mb-6">
+            <span class="text-acid">[01]</span>
+            <span>Beryllium Planar Driver &bull; CNC Aluminum</span>
+          </div>
 
-      <div class="grid md:grid-cols-12 gap-5">
-        <!-- Card 1: Global Edge Routing -->
-        <div class="spotlight-card md:col-span-7 rounded-md p-6 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="font-mono text-xs text-white/40 uppercase">Edge Mesh Routing</span>
-              <span class="font-mono text-xs text-accent">ANYCAST BGP</span>
+          <h1 class="font-display text-5xl sm:text-7xl font-bold tracking-tight leading-[0.96] text-white uppercase">
+            Sound <br/>
+            <span class="text-white/35">Sculpted in</span> <br/>
+            Raw Metal.
+          </h1>
+
+          <p class="mt-8 text-white/60 text-base sm:text-lg max-w-xl leading-relaxed font-light">
+            Engineered in Zurich for mastering engineers and obsessive listeners. Zero plastic resonance. Neutral, uncolored reference sound with adaptive spatial DSP.
+          </p>
+        </div>
+
+        <!-- Interactive Finish Switcher -->
+        <div class="mt-12 pt-8 border-t arch-border">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="block font-mono text-[11px] uppercase tracking-widest text-white/40">Select Anodized Finish</span>
+              <span id="finishName" class="font-display text-lg font-medium text-white mt-0.5 block">01 // Obsidian Matte</span>
             </div>
-            <h3 class="text-xl font-medium text-white mt-3">Automatic proximity execution</h3>
-            <p class="text-sm text-white/50 mt-2">Test real-time node ping across our primary bare-metal clusters.</p>
-          </div>
 
-          <div class="mt-6 space-y-2.5" id="regionList">
-            <button onclick="pingRegion(this, 'US-EAST (Virginia)', 7)" class="w-full flex items-center justify-between p-3 rounded-sm border border-accent/40 bg-accent/5 text-left transition">
-              <span class="font-mono text-xs text-white">US-EAST // Ashburn</span>
-              <span class="font-mono text-xs text-accent ping-val">7 ms &bull; ACTIVE</span>
-            </button>
-            <button onclick="pingRegion(this, 'EU-CENTRAL (Frankfurt)', 14)" class="w-full flex items-center justify-between p-3 rounded-sm border border-white/10 bg-white/[0.02] hover:border-white/25 text-left transition">
-              <span class="font-mono text-xs text-white/80">EU-CENTRAL // Frankfurt</span>
-              <span class="font-mono text-xs text-white/40 ping-val">Click to test</span>
-            </button>
-            <button onclick="pingRegion(this, 'AP-NORTHEAST (Tokyo)', 22)" class="w-full flex items-center justify-between p-3 rounded-sm border border-white/10 bg-white/[0.02] hover:border-white/25 text-left transition">
-              <span class="font-mono text-xs text-white/80">AP-NORTHEAST // Tokyo</span>
-              <span class="font-mono text-xs text-white/40 ping-val">Click to test</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Card 2: Drop-in SDK -->
-        <div class="spotlight-card md:col-span-5 rounded-md p-6 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between">
-              <span class="font-mono text-xs text-white/40 uppercase">Drop-in Integration</span>
-              <button id="copyCodeBtn" class="font-mono text-[11px] bg-white/10 hover:bg-white/20 text-white px-2.5 py-1 rounded-sm transition">
-                Copy Snippet
+            <div class="flex flex-wrap items-center gap-3" id="finishControls">
+              <button onclick="setFinish('obsidian', '01 // Obsidian Matte', this)" class="finish-btn active px-4 py-2 border border-acid bg-acid/10 font-mono text-xs text-white uppercase transition">
+                Obsidian
+              </button>
+              <button onclick="setFinish('titanium', '02 // Brushed Titanium', this)" class="finish-btn px-4 py-2 border arch-border bg-panel hover:border-white/30 font-mono text-xs text-white/60 uppercase transition">
+                Titanium
+              </button>
+              <button onclick="setFinish('acid', '03 // Acid Edition (Ltd)', this)" class="finish-btn px-4 py-2 border arch-border bg-panel hover:border-white/30 font-mono text-xs text-white/60 uppercase transition">
+                Acid Ltd
               </button>
             </div>
-            <h3 class="text-xl font-medium text-white mt-3">Drop-in OpenAI compatibility</h3>
-            <p class="text-sm text-white/50 mt-2">Switch your base URL and cut inference costs by up to 62% immediately.</p>
           </div>
+        </div>
+      </div>
 
-          <pre id="codeBlock" class="mt-6 bg-[#060608] border border-white/[0.08] p-4 rounded-sm font-mono text-xs text-white/80 overflow-x-auto leading-relaxed"><code><span class="text-accent">import</span> OpenAI <span class="text-accent">from</span> <span class="text-emerald-400">'openai'</span>;
-
-<span class="text-white/40">// Same client, new base URL</span>
-<span class="text-accent">const</span> client = <span class="text-accent">new</span> OpenAI({
-  baseURL: process.env.VECTRA_BASE_URL,
-  apiKey: process.env.VECTRA_KEY
-});
-
-<span class="text-accent">const</span> res = <span class="text-accent">await</span> client.chat.completions.create({
-  model: <span class="text-emerald-400">'vectra-nano'</span>,
-  messages, stream: <span class="text-accent">true</span>
-});</code></pre>
+      <!-- Right Interactive Hardware Render & Live Acoustic Ring -->
+      <div class="lg:col-span-5 p-8 sm:p-12 bg-panel flex flex-col items-center justify-between relative min-h-[460px]">
+        <div class="w-full flex items-center justify-between font-mono text-[11px] text-white/40">
+          <span>FREQ: 10Hz – 40kHz</span>
+          <span id="audioModeLabel" class="text-acid">DSP: NEUTRAL</span>
         </div>
 
-        <!-- Card 3: Benchmarks -->
-        <div id="benchmarks" class="spotlight-card md:col-span-12 rounded-md p-6 sm:p-8">
-          <div class="grid md:grid-cols-12 gap-8 items-center">
-            <div class="md:col-span-5">
-              <span class="font-mono text-xs uppercase tracking-widest text-accent">02 // Verified Benchmarks</span>
-              <h3 class="text-2xl font-semibold text-white mt-2">4x faster time-to-first-token than AWS Bedrock.</h3>
-              <p class="text-sm text-white/50 mt-3 leading-relaxed">
-                Tested across 10M production prompts with 4k context windows. Vectra eliminates hypervisor bottlenecks present in legacy cloud providers.
-              </p>
-            </div>
-            <div class="md:col-span-7 space-y-4">
-              <div>
-                <div class="flex justify-between font-mono text-xs mb-1.5">
-                  <span class="text-white font-semibold">VECTRA BARE-METAL</span>
-                  <span class="text-accent">8.4 ms</span>
-                </div>
-                <div class="w-full h-3 bg-white/[0.05] rounded-sm overflow-hidden">
-                  <div class="h-full bg-accent w-[18%] rounded-sm"></div>
-                </div>
-              </div>
-              <div>
-                <div class="flex justify-between font-mono text-xs mb-1.5">
-                  <span class="text-white/60">AWS Bedrock (Standard)</span>
-                  <span class="text-white/60">34.2 ms</span>
-                </div>
-                <div class="w-full h-3 bg-white/[0.05] rounded-sm overflow-hidden">
-                  <div class="h-full bg-white/30 w-[68%] rounded-sm"></div>
-                </div>
-              </div>
-              <div>
-                <div class="flex justify-between font-mono text-xs mb-1.5">
-                  <span class="text-white/60">Legacy GPU Cloud</span>
-                  <span class="text-white/60">49.0 ms</span>
-                </div>
-                <div class="w-full h-3 bg-white/[0.05] rounded-sm overflow-hidden">
-                  <div class="h-full bg-white/20 w-[94%] rounded-sm"></div>
-                </div>
+        <!-- Interactive CNC Acoustic Driver Visual -->
+        <div class="relative my-8 flex items-center justify-center">
+          <!-- Outer rotating technical ring -->
+          <div class="w-72 h-72 sm:w-80 sm:h-80 rounded-full border border-dashed border-white/15 spin-slow absolute"></div>
+          
+          <!-- Main Hardware Cup -->
+          <div id="hardwareCup" class="hardware-chassis finish-obsidian w-60 h-60 sm:w-64 sm:h-64 rounded-full border border-white/15 flex items-center justify-center relative">
+            <!-- Acoustic Mesh Pattern -->
+            <div class="w-44 h-44 rounded-full border border-white/10 bg-black/50 backdrop-blur-sm flex items-center justify-center relative overflow-hidden">
+              <canvas id="driverCanvas" class="w-full h-full"></canvas>
+              <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+                <span class="font-mono text-[10px] tracking-widest text-white/40">AETHER</span>
+                <span class="font-display font-bold text-sm tracking-wider text-white mt-0.5">MK-I</span>
               </div>
             </div>
           </div>
+        </div>
+
+        <!-- Interactive Frequency Profile Selector -->
+        <div class="w-full grid grid-cols-3 gap-2 pt-4 border-t arch-border">
+          <button onclick="setDspMode('NEUTRAL', 1.0, this)" class="dsp-btn py-2 font-mono text-[11px] uppercase bg-white text-void font-semibold transition">
+            Flat Studio
+          </button>
+          <button onclick="setDspMode('SUB-BASS', 2.1, this)" class="dsp-btn py-2 font-mono text-[11px] uppercase bg-void border arch-border text-white/60 hover:text-white transition">
+            Sub Boost
+          </button>
+          <button onclick="setDspMode('SPATIAL', 1.6, this)" class="dsp-btn py-2 font-mono text-[11px] uppercase bg-void border arch-border text-white/60 hover:text-white transition">
+            3D Stage
+          </button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Interactive ROI / Cost Estimator -->
-  <section id="roi" class="py-20 px-6 border-t border-white/[0.06]">
-    <div class="max-w-4xl mx-auto">
-      <div class="text-center mb-12">
-        <span class="font-mono text-xs uppercase tracking-widest text-accent">03 // Infrastructure Calculator</span>
-        <h2 class="text-3xl sm:text-4xl font-semibold text-white mt-2">Calculate your monthly savings.</h2>
+  <!-- Technical Metrics Strip -->
+  <section class="border-b arch-border bg-panel/60">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-white/[0.09]">
+      <div class="p-6 sm:p-8">
+        <div class="font-mono text-xs text-white/40 uppercase">THD + Noise</div>
+        <div class="font-display text-3xl font-bold text-white mt-2">&lt; 0.004%</div>
+        <div class="font-mono text-[11px] text-acid mt-1">Reference Grade</div>
+      </div>
+      <div class="p-6 sm:p-8">
+        <div class="font-mono text-xs text-white/40 uppercase">Battery Endurance</div>
+        <div class="font-display text-3xl font-bold text-white mt-2">68 Hours</div>
+        <div class="font-mono text-[11px] text-white/40 mt-1">aptX Lossless &amp; LDAC</div>
+      </div>
+      <div class="p-6 sm:p-8">
+        <div class="font-mono text-xs text-white/40 uppercase">Chassis Mass</div>
+        <div class="font-display text-3xl font-bold text-white mt-2">284 Grams</div>
+        <div class="font-mono text-[11px] text-white/40 mt-1">Grade-5 Bead-Blasted Alloy</div>
+      </div>
+      <div class="p-6 sm:p-8">
+        <div class="font-mono text-xs text-white/40 uppercase">Latency</div>
+        <div class="font-display text-3xl font-bold text-white mt-2">1.8 ms</div>
+        <div class="font-mono text-[11px] text-acid mt-1">USB-C DAC Direct</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive ANC & Acoustic Calibration Lab -->
+  <section id="acoustics" class="py-20 px-6 border-b arch-border">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-5 space-y-6">
+        <span class="font-mono text-xs uppercase tracking-widest text-acid">[02] // Acoustic Lab</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase tracking-tight text-white">
+          Test Active Isolation in Real Time.
+        </h2>
+        <p class="text-white/60 text-sm sm:text-base leading-relaxed">
+          8 beamforming microphones sample ambient noise 48,000 times per second. Adjust the isolation threshold below to inspect attenuation across the audible spectrum.
+        </p>
+
+        <div class="p-6 bg-panel border arch-border space-y-4">
+          <div class="flex justify-between font-mono text-xs">
+            <span class="text-white/50 uppercase">ANC Attenuation Level</span>
+            <span id="ancDbLabel" class="text-acid font-semibold">-42 dB (Studio Isolation)</span>
+          </div>
+          <input type="range" id="ancSlider" min="0" max="48" value="42" class="w-full" />
+          <div class="flex justify-between font-mono text-[10px] text-white/35">
+            <span>TRANSPARENT (0dB)</span>
+            <span>COMMUTE (-25dB)</span>
+            <span>MAX ISOLATION (-48dB)</span>
+          </div>
+        </div>
       </div>
 
-      <div class="spotlight-card rounded-md p-8">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-          <span class="font-mono text-xs uppercase text-white/50">Monthly Token Volume</span>
-          <span id="tokenDisplay" class="font-mono text-2xl font-semibold text-white">500M Tokens / mo</span>
-        </div>
-
-        <input type="range" id="tokenSlider" min="50" max="2000" step="50" value="500" class="w-full mb-8" />
-
-        <div class="grid sm:grid-cols-3 gap-4">
-          <div class="p-4 rounded-sm border border-white/[0.08] bg-white/[0.02]">
-            <div class="font-mono text-xs text-white/40">Legacy Cloud Cost</div>
-            <div id="legacyCost" class="font-mono text-2xl font-semibold text-white/60 line-through mt-1">$4,250</div>
+      <div class="lg:col-span-7">
+        <div class="bg-panel border arch-border p-6 sm:p-8">
+          <div class="flex items-center justify-between mb-4 font-mono text-xs">
+            <span class="text-white/50">SPECTRUM ATTENUATION CURVE</span>
+            <span class="text-acid">LIVE SIMULATION</span>
           </div>
-          <div class="p-4 rounded-sm border border-white/[0.08] bg-white/[0.02]">
-            <div class="font-mono text-xs text-white/40">Vectra Edge Cost</div>
-            <div id="vectraCost" class="font-mono text-2xl font-semibold text-white mt-1">$1,600</div>
-          </div>
-          <div class="p-4 rounded-sm border border-accent/50 bg-accent/10">
-            <div class="font-mono text-xs text-accent uppercase">Net Annual Savings</div>
-            <div id="annualSavings" class="font-mono text-2xl font-semibold text-accent mt-1">$31,800 / yr</div>
-          </div>
+          <canvas id="ancCurveCanvas" class="w-full h-56 block bg-void border arch-border"></canvas>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Final CTA -->
-  <section id="cta" class="py-24 px-6 border-t border-white/[0.06]">
-    <div class="max-w-4xl mx-auto text-center space-y-6">
-      <h2 class="text-3xl sm:text-5xl font-semibold tracking-tight text-white">
-        Ready to deploy at the edge?
-      </h2>
-      <p class="text-white/50 max-w-lg mx-auto text-sm sm:text-base">
-        Spin up your dedicated inference cluster in under 45 seconds. Includes $200 in free compute credits.
-      </p>
-      <form onsubmit="handleDeploy(event)" class="max-w-md mx-auto flex flex-col sm:flex-row gap-3 pt-2">
-        <input type="email" required placeholder="engineer@company.com" class="flex-1 bg-surface border border-white/15 focus:border-accent outline-none px-4 py-3 rounded-sm font-mono text-xs text-white placeholder:text-white/30" />
-        <button type="submit" class="bg-accent hover:bg-[#ff661a] text-white font-mono text-xs uppercase tracking-wider px-6 py-3 rounded-sm transition whitespace-nowrap">
-          Get API Key
+  <!-- Pre-Order / Batch Reservation -->
+  <section id="reserve" class="py-24 px-6">
+    <div class="max-w-5xl mx-auto bg-panel border arch-border p-8 sm:p-14 grid md:grid-cols-12 gap-10 items-center">
+      <div class="md:col-span-7 space-y-4">
+        <span class="font-mono text-xs uppercase tracking-widest text-acid">[03] // Batch 04 Allocation</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white uppercase">
+          Reserve your serialized unit.
+        </h2>
+        <p class="text-white/55 text-sm leading-relaxed">
+          Each AETHER // 01 unit is individually laser-serialized and ships with a custom flight case, braided OFC balanced cable, and 3-year studio warranty.
+        </p>
+        <div class="pt-2 flex items-center gap-6 font-mono text-xs text-white/70">
+          <span>&#10003; Ships Worldwide</span>
+          <span>&#10003; 30-Day Studio Trial</span>
+        </div>
+      </div>
+
+      <div class="md:col-span-5 bg-void border arch-border p-6 space-y-5">
+        <div class="flex justify-between items-baseline border-b arch-border pb-4">
+          <div>
+            <div class="font-display font-semibold text-white">AETHER // 01</div>
+            <div id="checkoutFinish" class="font-mono text-xs text-white/45 mt-0.5">Obsidian Matte</div>
+          </div>
+          <div class="font-display text-2xl font-bold text-white">$549</div>
+        </div>
+
+        <button onclick="reserveUnit(this)" class="w-full bg-acid hover:bg-[#d9ff33] text-void font-mono text-xs font-semibold uppercase tracking-widest py-4 transition">
+          Lock Allocation &rarr;
         </button>
-      </form>
-      <p id="deployFeedback" class="font-mono text-xs text-emerald-400 hidden">✓ Provisioning token sent. Check your inbox.</p>
+        <p id="reserveMsg" class="font-mono text-[11px] text-center text-white/40">
+          14 of 200 units remaining in Batch 04
+        </p>
+      </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="border-t border-white/[0.06] py-8 px-6">
-    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-white/40">
-      <div>VECTRA SYSTEMS INC. // ALL SYSTEMS OPERATIONAL</div>
-      <div class="flex gap-6">
-        <a href="#architecture" class="hover:text-white transition">ARCHITECTURE</a>
-        <a href="#benchmarks" class="hover:text-white transition">BENCHMARKS</a>
-        <a href="#roi" class="hover:text-white transition">PRICING</a>
+  <footer class="border-t arch-border py-8 px-6 font-mono text-xs text-white/40">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div>AETHER ACOUSTICS AG // ZURICH &mdash; TOKYO</div>
+      <div class="flex gap-8">
+        <a href="#studio" class="hover:text-white transition">DESIGN</a>
+        <a href="#acoustics" class="hover:text-white transition">LAB</a>
+        <a href="#reserve" class="hover:text-white transition">PRE-ORDER</a>
       </div>
     </div>
-    <div class="max-w-6xl mx-auto mt-6 text-center sm:text-left font-mono text-[11px] text-white/35">Concept site · Designed &amp; built by <a href="https://juan-pablo-sanchez-ramirez.vercel.app/" target="_blank" rel="noopener" class="underline underline-offset-4 hover:text-white transition">Juan Pablo Sánchez Ramírez</a></div>
+    <div class="max-w-7xl mx-auto mt-6 text-center sm:text-left text-[11px] text-white/35">Concept site · Designed &amp; built by <a href="https://juan-pablo-sanchez-ramirez.vercel.app/" target="_blank" rel="noopener" class="underline underline-offset-4 hover:text-white transition">Juan Pablo Sánchez Ramírez</a></div>
   </footer>
 
   <script>
-    // 1. Spotlight Mouse Tracking
-    document.querySelectorAll('.spotlight-card').forEach(card => {
-      card.addEventListener('mousemove', e => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
-        card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+    // 1. Finish Switcher
+    function setFinish(style, label, btn) {
+      const cup = document.getElementById('hardwareCup');
+      cup.classList.remove('finish-obsidian', 'finish-titanium', 'finish-acid');
+      cup.classList.add(`finish-${style}`);
+
+      document.getElementById('finishName').textContent = label;
+      document.getElementById('checkoutFinish').textContent = label.split('// ')[1];
+
+      document.querySelectorAll('.finish-btn').forEach(b => {
+        b.classList.remove('border-acid', 'bg-acid/10', 'text-white');
+        b.classList.add('arch-border', 'bg-panel', 'text-white/60');
       });
-    });
+      btn.classList.remove('arch-border', 'bg-panel', 'text-white/60');
+      btn.classList.add('border-acid', 'bg-acid/10', 'text-white');
+    }
 
-    // 2. Interactive Telemetry Sandbox
-    let baseLatency = 6.2;
-    let baseTps = 4200;
-    let concurrency = 1250;
+    // 2. DSP Mode & Driver Canvas Visualizer
+    let dspIntensity = 1.0;
+    function setDspMode(mode, intensity, btn) {
+      dspIntensity = intensity;
+      document.getElementById('audioModeLabel').textContent = `DSP: ${mode}`;
 
-    const modelBtns = document.querySelectorAll('.model-btn');
-    const concurrencySlider = document.getElementById('concurrencySlider');
-    const concurrencyVal = document.getElementById('concurrencyVal');
-    const liveLatency = document.getElementById('liveLatency');
-    const liveTps = document.getElementById('liveTps');
-    const statusBadge = document.getElementById('statusBadge');
+      document.querySelectorAll('.dsp-btn').forEach(b => {
+        b.className = 'dsp-btn py-2 font-mono text-[11px] uppercase bg-void border arch-border text-white/60 hover:text-white transition';
+      });
+      btn.className = 'dsp-btn py-2 font-mono text-[11px] uppercase bg-white text-void font-semibold transition';
+    }
 
-    function updateTelemetry() {
-      const loadFactor = concurrency / 1250;
-      const calculatedLatency = (baseLatency * (0.85 + loadFactor * 0.25)).toFixed(1);
-      const calculatedTps = Math.round(baseTps * (1 - (concurrency / 25000)));
+    const driverCanvas = document.getElementById('driverCanvas');
+    const dCtx = driverCanvas.getContext('2d');
+    let dTick = 0;
 
-      concurrencyVal.textContent = `${Number(concurrency).toLocaleString()} req/s`;
-      liveLatency.textContent = `${calculatedLatency} ms`;
-      liveTps.textContent = `${calculatedTps.toLocaleString()} tok/s`;
+    function animateDriver() {
+      driverCanvas.width = driverCanvas.offsetWidth * 2;
+      driverCanvas.height = driverCanvas.offsetHeight * 2;
+      const w = driverCanvas.width;
+      const h = driverCanvas.height;
+      const cx = w / 2;
+      const cy = h / 2;
 
-      if (concurrency > 3800) {
-        statusBadge.textContent = 'HIGH LOAD';
-        statusBadge.className = 'font-mono text-[11px] text-amber-400 bg-amber-400/10 px-2 py-0.5 rounded';
-      } else {
-        statusBadge.textContent = 'OPTIMAL';
-        statusBadge.className = 'font-mono text-[11px] text-emerald-400 bg-emerald-400/10 px-2 py-0.5 rounded';
+      dCtx.clearRect(0, 0, w, h);
+
+      for (let i = 1; i <= 4; i++) {
+        const pulse = Math.sin(dTick * 0.05 * dspIntensity - i * 0.8) * (6 * dspIntensity);
+        const radius = (i * 26) + pulse;
+        dCtx.beginPath();
+        dCtx.arc(cx, cy, Math.max(10, radius), 0, Math.PI * 2);
+        dCtx.strokeStyle = i === 2 ? 'rgba(204, 255, 0, 0.45)' : 'rgba(255, 255, 255, 0.12)';
+        dCtx.lineWidth = 2;
+        dCtx.stroke();
       }
+
+      dTick++;
+      requestAnimationFrame(animateDriver);
     }
+    animateDriver();
 
-    modelBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        modelBtns.forEach(b => {
-          b.classList.remove('border-accent', 'bg-accent/10', 'text-white');
-          b.classList.add('border-white/10', 'bg-white/[0.02]', 'text-white/60');
-        });
-        btn.classList.remove('border-white/10', 'bg-white/[0.02]', 'text-white/60');
-        btn.classList.add('border-accent', 'bg-accent/10', 'text-white');
+    // 3. ANC Acoustic Curve Canvas
+    const ancSlider = document.getElementById('ancSlider');
+    const ancDbLabel = document.getElementById('ancDbLabel');
+    const ancCanvas = document.getElementById('ancCurveCanvas');
+    const aCtx = ancCanvas.getContext('2d');
 
-        baseLatency = parseFloat(btn.dataset.latency);
-        baseTps = parseInt(btn.dataset.tps);
-        updateTelemetry();
-      });
-    });
+    function drawAncCurve() {
+      const db = parseInt(ancSlider.value);
+      let tag = 'Transparent Mode';
+      if (db >= 38) tag = 'Studio Isolation';
+      else if (db >= 20) tag = 'Urban Commute';
+      else if (db > 5) tag = 'Light Attenuation';
 
-    concurrencySlider.addEventListener('input', e => {
-      concurrency = e.target.value;
-      updateTelemetry();
-    });
+      ancDbLabel.textContent = `-${db} dB (${tag})`;
 
-    // 3. Live Canvas Waveform Animation
-    const canvas = document.getElementById('telemetryCanvas');
-    const ctx = canvas.getContext('2d');
-    let phase = 0;
+      ancCanvas.width = ancCanvas.offsetWidth * 2;
+      ancCanvas.height = ancCanvas.offsetHeight * 2;
+      const w = ancCanvas.width;
+      const h = ancCanvas.height;
 
-    function drawWave() {
-      canvas.width = canvas.offsetWidth * window.devicePixelRatio;
-      canvas.height = canvas.offsetHeight * window.devicePixelRatio;
-      ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
+      aCtx.clearRect(0, 0, w, h);
 
-      const width = canvas.offsetWidth;
-      const height = canvas.offsetHeight;
-      ctx.clearRect(0, 0, width, height);
-
-      // Grid line center
-      ctx.strokeStyle = 'rgba(255,255,255,0.06)';
-      ctx.beginPath();
-      ctx.moveTo(0, height / 2);
-      ctx.lineTo(width, height / 2);
-      ctx.stroke();
-
-      // Dynamic orange wave based on concurrency
-      ctx.strokeStyle = '#FF5500';
-      ctx.lineWidth = 2;
-      ctx.beginPath();
-
-      const amplitude = 12 + (concurrency / 5000) * 26;
-      const frequency = 0.02 + (concurrency / 5000) * 0.03;
-
-      for (let x = 0; x < width; x++) {
-        const y = height / 2 + Math.sin(x * frequency + phase) * amplitude * Math.sin(x / width * Math.PI);
-        if (x === 0) ctx.moveTo(x, y);
-        else ctx.lineTo(x, y);
+      // Subtle reference grid
+      aCtx.strokeStyle = 'rgba(255,255,255,0.06)';
+      aCtx.lineWidth = 1;
+      for (let y = h * 0.25; y < h; y += h * 0.25) {
+        aCtx.beginPath();
+        aCtx.moveTo(0, y);
+        aCtx.lineTo(w, y);
+        aCtx.stroke();
       }
-      ctx.stroke();
 
-      phase += 0.06 + (concurrency / 5000) * 0.08;
-      requestAnimationFrame(drawWave);
+      // Ambient Noise Baseline (Grey)
+      aCtx.beginPath();
+      aCtx.strokeStyle = 'rgba(255,255,255,0.28)';
+      aCtx.lineWidth = 2;
+      for (let x = 0; x <= w; x += 6) {
+        const y = h * 0.28 + Math.sin(x * 0.015) * 16;
+        if (x === 0) aCtx.moveTo(x, y);
+        else aCtx.lineTo(x, y);
+      }
+      aCtx.stroke();
+
+      // Attenuated Signal Curve (Acid Lime)
+      aCtx.beginPath();
+      aCtx.strokeStyle = '#CCFF00';
+      aCtx.lineWidth = 3;
+      const drop = (db / 48) * (h * 0.52);
+
+      for (let x = 0; x <= w; x += 6) {
+        const freqFactor = Math.sin((x / w) * Math.PI);
+        const y = (h * 0.28) + (drop * freqFactor) + Math.cos(x * 0.02) * 10;
+        if (x === 0) aCtx.moveTo(x, y);
+        else aCtx.lineTo(x, y);
+      }
+      aCtx.stroke();
     }
-    drawWave();
 
-    // 4. Region Ping Interaction
-    function pingRegion(btn, name, ms) {
-      document.querySelectorAll('#regionList button').forEach(b => {
-        b.className = 'w-full flex items-center justify-between p-3 rounded-sm border border-white/10 bg-white/[0.02] hover:border-white/25 text-left transition';
-        b.querySelector('.ping-val').className = 'font-mono text-xs text-white/40 ping-val';
-        b.querySelector('.ping-val').textContent = 'Click to test';
-      });
+    ancSlider.addEventListener('input', drawAncCurve);
+    window.addEventListener('resize', drawAncCurve);
+    drawAncCurve();
 
-      btn.className = 'w-full flex items-center justify-between p-3 rounded-sm border border-accent/40 bg-accent/5 text-left transition';
-      const valSpan = btn.querySelector('.ping-val');
-      valSpan.className = 'font-mono text-xs text-accent ping-val';
-      valSpan.textContent = 'Pinging...';
-
-      setTimeout(() => {
-        const jitter = Math.floor(Math.random() * 3);
-        valSpan.textContent = `${ms + jitter} ms • ACTIVE`;
-      }, 280);
-    }
-
-    // 5. Copy Code Button
-    document.getElementById('copyCodeBtn').addEventListener('click', function() {
-      const code = document.getElementById('codeBlock').innerText;
-      const btn = this;
-      navigator.clipboard.writeText(code).then(() => { btn.textContent = 'Copied!'; }).catch(() => { btn.textContent = 'Select & copy'; });
-      setTimeout(() => btn.textContent = 'Copy Snippet', 1800);
-    });
-
-    // 6. ROI Cost Calculator
-    const tokenSlider = document.getElementById('tokenSlider');
-    const tokenDisplay = document.getElementById('tokenDisplay');
-    const legacyCost = document.getElementById('legacyCost');
-    const vectraCost = document.getElementById('vectraCost');
-    const annualSavings = document.getElementById('annualSavings');
-
-    tokenSlider.addEventListener('input', e => {
-      const millions = parseInt(e.target.value);
-      const legacy = Math.round(millions * 8.5);
-      const vectra = Math.round(millions * 3.2);
-      const savedYearly = (legacy - vectra) * 12;
-
-      tokenDisplay.textContent = millions >= 1000 
-        ? `${(millions / 1000).toFixed(2)}B Tokens / mo` 
-        : `${millions}M Tokens / mo`;
-      legacyCost.textContent = `$${legacy.toLocaleString()}`;
-      vectraCost.textContent = `$${vectra.toLocaleString()}`;
-      annualSavings.textContent = `$${savedYearly.toLocaleString()} / yr`;
-    });
-
-    // 7. Form Feedback
-    function handleDeploy(e) {
-      e.preventDefault();
-      document.getElementById('deployFeedback').classList.remove('hidden');
-      e.target.reset();
+    // 4. Batch Reservation Interaction
+    let remaining = 14;
+    function reserveUnit(btn) {
+      if (remaining > 1) {
+        remaining--;
+        btn.textContent = '✓ Unit Reserved in Batch 04';
+        btn.classList.remove('bg-acid', 'text-void');
+        btn.classList.add('bg-white', 'text-void');
+        document.getElementById('reserveMsg').textContent = `${remaining} of 200 units remaining in Batch 04`;
+        setTimeout(() => {
+          btn.textContent = 'Lock Allocation →';
+          btn.classList.remove('bg-white');
+          btn.classList.add('bg-acid');
+        }, 2200);
+      }
     }
   </script>
 </body>
