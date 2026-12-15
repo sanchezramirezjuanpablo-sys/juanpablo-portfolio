@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Pablo Sánchez Ramírez — Web designer & front-end developer</title>
+<meta name="claude:search" content="Personal portfolio for a web designer and front-end developer. A dark, cinematic one-page site that shows four landing page projects (a 3D creative studio, an AI infrastructure SaaS, a fintech treasury platform and a premium headphone product) with live links, an about section, a working process and a contact block.">
+<meta name="description" content="Juan Pablo Sánchez Ramírez designs and builds high-end, interactive landing pages. Selected work: Nebula Studio, Vectra AI, Kronos Finance and Aether Audio.">
+<meta property="og:title" content="Juan Pablo Sánchez Ramírez — Web designer & front-end developer">
+<meta property="og:description" content="High-end, interactive landing pages. Selected work: Nebula, Vectra, Kronos, Aether.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07080c;--bg2:#0e1018;--ink:#eef0f6;--mute:#9aa0b4;--line:#1f2330;--acc:#7c5cff;--acc2:#2de2c4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.05;margin:0}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:88px 0;border-top:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line)}
+.btn.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:9;background:rgba(7,8,12,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font:700 20px 'Space Grotesk',sans-serif;text-decoration:none}.logo i{font-style:normal;color:var(--acc2)}
+nav{display:flex;gap:22px;align-items:center}nav a{text-decoration:none;color:var(--mute);font-weight:500}nav a:hover{color:var(--ink)}
+@media(max-width:620px){nav a.hide{display:none}}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#top">Juan Pablo Sánchez<i>.</i></a>
+  <nav><a class="hide" href="#work">Work</a><a class="hide" href="#about">About</a><a class="btn p" href="#contact">Let's talk</a></nav>
+</div></header>
+
+<style>
+.hero{position:relative;padding:72px 0 64px;overflow:hidden;border:0}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:70vw;height:70vw;max-width:900px;max-height:900px;background:radial-gradient(circle,rgba(124,92,255,.35),transparent 60%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:auto auto -30% -15%;width:60vw;height:60vw;max-width:800px;max-height:800px;background:radial-gradient(circle,rgba(45,226,196,.18),transparent 60%);pointer-events:none}
+.hg{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,72px);letter-spacing:-.02em}
+.hero p{color:var(--mute);font-size:18px;max-width:34em;margin:22px 0 30px}
+.hb{display:flex;gap:12px;flex-wrap:wrap}
+.avail{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;color:var(--mute);font-size:14px}
+.avail b{width:9px;height:9px;border-radius:50%;background:var(--acc2);box-shadow:0 0 0 0 rgba(45,226,196,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(45,226,196,0)}100%{box-shadow:0 0 0 0 rgba(45,226,196,0)}}
+.stack3{position:relative;height:520px}
+.win{position:absolute;width:78%;border-radius:14px;overflow:hidden;border:1px solid #2a2f40;box-shadow:0 30px 80px rgba(0,0,0,.55);transition:transform .5s}
+.win .bar{height:28px;background:#141722;display:flex;align-items:center;gap:6px;padding:0 12px}.win .bar i{width:9px;height:9px;border-radius:50%;background:#2e3346}
+.win .bar span{margin-left:10px;font-size:11px;color:var(--mute)}
+.win .sc{height:250px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px}
+.win .sc h4{margin:0;font:700 26px/1.05 'Space Grotesk',sans-serif}.win .sc p{margin:0;font-size:13px;opacity:.8}
+.w1{top:0;left:0;transform:rotate(-4deg)}.w2{top:70px;right:0;transform:rotate(3deg)}.w3{top:230px;left:6%;transform:rotate(-1deg)}.w4{top:300px;right:4%;transform:rotate(4deg)}
+.stack3:hover .w1{transform:rotate(-6deg) translate(-10px,-10px)}.stack3:hover .w4{transform:rotate(6deg) translate(10px,10px)}
+@media(max-width:860px){.hg{grid-template-columns:minmax(0,1fr)}.stack3{height:440px}.win .sc{height:190px}}
+</style>
+<div class="hero" id="top"><div class="wrap hg">
+  <div>
+    <div class="avail"><b></b>Juan Pablo Sánchez Ramírez · Available for remote projects</div>
+    <h1>I design and build landing pages that feel premium.</h1>
+    <p>Web designer and front-end developer focused on bold visual direction, smooth interaction and pixel-level detail. Every project ships live, responsive and fast.</p>
+    <div class="hb"><a class="btn p" href="#work">See selected work</a><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="stack3" aria-hidden="true">
+    <div class="win w1"><div class="bar"><i></i><i></i><i></i><span>nebula-studio</span></div><div class="sc" style="background:radial-gradient(circle at 70% 30%,#6d3cff,#12062e 65%)"><h4>We craft spatial websites.</h4><p>Nebula Studio</p></div></div>
+    <div class="win w2"><div class="bar"><i></i><i></i><i></i><span>vectra-ai</span></div><div class="sc" style="background:linear-gradient(160deg,#032a2a,#05070c 70%);color:#c9fff4"><h4>Zero-latency AI infrastructure.</h4><p>Vectra AI</p></div></div>
+    <div class="win w3"><div class="bar"><i></i><i></i><i></i><span>kronos-finance</span></div><div class="sc" style="background:linear-gradient(160deg,#1d1a0c,#07080c 70%);color:#ffe9a8"><h4>Programmable corporate treasury.</h4><p>Kronos Finance</p></div></div>
+    <div class="win w4"><div class="bar"><i></i><i></i><i></i><span>aether-audio</span></div><div class="sc" style="background:radial-gradient(circle at 30% 20%,#5a5f6b,#111216 70%);color:#f2f2f2"><h4>Sound sculpted in raw metal.</h4><p>Aether Audio</p></div></div>
+  </div>
+</div></div>
+
+<style>
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.sh h2{font-size:clamp(32px,4.5vw,52px)}.sh p{color:var(--mute);max-width:30em;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg2);text-decoration:none;transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-4px);border-color:#3a3f55}
+.card .art{height:220px;padding:24px;display:flex;align-items:flex-end}
+.card .art h3{font-size:30px}
+.card .bd{padding:22px 24px 26px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card .ty{font-size:14px;color:var(--acc2);font-weight:600}
+.card .bd p{margin:0;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{font-size:13px;padding:5px 11px;border-radius:999px;background:#171a25;color:#c8cbe0}
+.go{margin-top:auto;font-weight:600}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work"><div class="wrap">
+  <div class="sh"><h2>Selected work</h2><p>Four concept brands, four very different industries. Each one is live: open it and play with it.</p></div>
+  <div class="grid" id="cards"></div>
+</div></section>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.ab h2{font-size:clamp(32px,4.5vw,52px)}.ab p{color:var(--mute);font-size:17px;margin:0 0 16px}
+.steps{display:grid;gap:14px}
+.step{border:1px solid var(--line);border-radius:16px;padding:20px 22px;background:var(--bg2)}
+.step h3{font-size:20px;margin-bottom:6px}.step p{margin:0;font-size:15px}
+.step em{font-style:normal;color:var(--acc)}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="wrap ab">
+  <div>
+    <h2>Design and code, from the same hands.</h2>
+    <p style="margin-top:22px">I take a page from blank canvas to live URL: visual direction, layout, copy polish, interaction and deployment. That means fewer handoffs and details that survive all the way to production.</p>
+    <p>I treat every project as a chance to raise my own bar. Each site in this portfolio is sharper than the one before it, and the next one will be better still.</p>
+  </div>
+  <div class="steps">
+    <div class="step"><h3><em>Direct.</em> A clear visual idea</h3><p>Brand mood, palette and type chosen to fit the product, not a template.</p></div>
+    <div class="step"><h3><em>Build.</em> Responsive and interactive</h3><p>Layouts that hold up from phone to widescreen, with interaction that explains the product: simulators, calculators, live controls.</p></div>
+    <div class="step"><h3><em>Ship.</em> Live and fast</h3><p>Deployed, tested on real devices and ready to share from day one.</p></div>
+  </div>
+</div></section>
+
+<style>
+.ct{text-align:center;padding:110px 0;background:radial-gradient(ellipse at 50% 120%,rgba(124,92,255,.3),transparent 60%)}
+.ct h2{font-size:clamp(36px,6vw,64px)}.ct p{color:var(--mute);max-width:32em;margin:18px auto 30px}
+.ct .hb{justify-content:center}.ct .btn.p{overflow-wrap:anywhere;text-align:center;max-width:100%}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section class="ct" id="contact"><div class="wrap">
+  <h2>Have a project in mind?</h2>
+  <p>I'm open to freelance work and remote front-end roles. Send me a message and I'll reply within 24 hours.</p>
+  <div class="hb">
+    <a class="btn p" href="mailto:sanchezramirezjuanpablo@gmail.com">sanchezramirezjuanpablo@gmail.com</a>
+    <a class="btn" href="https://github.com/sanchezramirezjuanpablo-sys" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/juan-pablo-s%C3%A1nchez-ram%C3%ADrez-9a43b5261/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Juan Pablo Sánchez Ramírez</span><span>Based in Colombia · Working remotely</span></div></footer>
+
+<script>
+{
+const P=[
+ {n:'Nebula Studio',t:'Creative studio · 3D web',u:'https://nebula-studio-mu.vercel.app/',d:'A landing page for a creative engineering studio, with a real-time 3D sandbox you control: geometry, lighting and rotation speed.',g:['Interactive 3D','Live controls','Project brief modal'],bg:'radial-gradient(circle at 75% 25%,#7b4dff,#14072f 65%)',c:'#fff',h:'We craft spatial websites.'},
+ {n:'Vectra AI',t:'SaaS · AI infrastructure',u:'https://vectra-ai-virid.vercel.app/',d:'A product site for AI inference infrastructure, with a model selector, live telemetry, region ping tests and a cost calculator.',g:['Live telemetry','Cost calculator','Benchmarks'],bg:'linear-gradient(160deg,#04393a,#05070c 75%)',c:'#c9fff4',h:'Zero-latency AI infrastructure.'},
+ {n:'Kronos Finance',t:'Fintech · Corporate treasury',u:'https://kronos-finance-nu.vercel.app/',d:'A treasury platform pitch with a yield simulator that recalculates returns as you type, plus a simulated settlement feed.',g:['Yield simulator','Live feed','Onboarding flow'],bg:'linear-gradient(160deg,#2a240c,#07080c 75%)',c:'#ffe9a8',h:'Programmable corporate treasury.'},
+ {n:'Aether Audio',t:'Hardware · Product launch',u:'https://aether-audio-indol.vercel.app/',d:'A launch page for premium studio headphones, with a finish selector, an interactive noise-cancelling demo and a limited pre-order batch.',g:['Product configurator','ANC demo','Pre-order'],bg:'radial-gradient(circle at 30% 20%,#6a707e,#111216 70%)',c:'#f2f2f2',h:'Sound sculpted in raw metal.'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+document.getElementById('cards').innerHTML=P.map(p=>`<a class="card" href="${esc(p.u)}" target="_blank" rel="noopener"><div class="art" style="background:${p.bg};color:${p.c}"><h3>${esc(p.h)}</h3></div><div class="bd"><span class="ty">${esc(p.t)}</span><h3 style="font-size:24px">${esc(p.n)}</h3><p>${esc(p.d)}</p><div class="tags">${p.g.map(x=>`<span>${esc(x)}</span>`).join('')}</div><span class="go">View live site ↗</span></div></a>`).join('');
+}
+</script>
+</body>
+</html>
